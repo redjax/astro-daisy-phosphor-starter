@@ -12,7 +12,7 @@ echo
 if [[ -d "${REPO_ROOT}/.git" ]]; then
   echo "Deleting .git directory"
 
-  rm -r "${REPO_ROOT}/.git"
+  rm -rf "${REPO_ROOT}/.git"
 
   echo "Re-initializing git"
   git init -b main
