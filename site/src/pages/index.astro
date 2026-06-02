@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/demo/BaseLayout.astro";
+import HelloWorld from "../components/demo/HelloWorld.astro";
+import ExButton from "../components/demo/ExButton.astro";
+import ExCard from "../components/demo/ExCard.astro";
+import ExIconHouse from "../components/demo/ExIconHouse.astro";
+---
+
+<BaseLayout title="Home">
+  <section class="space-y-6">
+    <h1 class="text-3xl font-bold text-balance">Astro Starter</h1>
+
+    <HelloWorld name="Developer" />
+
+    <ExButton label="Example" />
+
+    <ExCard cardTitle="Test card">
+      <p>This is an example card</p>
+
+      <p class="pt-2">
+        <ExIconHouse />
+      </p>
+    </ExCard>
+  </section>
+</BaseLayout>
